@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <extension type="plugin" group="system" method="upgrade">
 	<name>plg_system_db8osmapfix</name>
 	<author>Peter Martin</author>
-	<creationDate>May 2026</creationDate>
+	<creationDate>2026-05-13</creationDate>
 	<copyright>(C) 2026 Peter Martin. All rights reserved.</copyright>
 	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
 	<authorEmail>info@db8.nl</authorEmail>
@@ -24,13 +24,7 @@
 	<config>
 		<fields name="params">
 			<fieldset name="basic">
-				<field
-					name="ordering_note"
-					type="note"
-					class="alert alert-info"
-					label="PLG_SYSTEM_DB8OSMAPFIX_ORDERING_NOTE_LABEL"
-					description="PLG_SYSTEM_DB8OSMAPFIX_ORDERING_NOTE"
-				/>
+				<field name="ordering_note" type="note" class="alert alert-info" label="PLG_SYSTEM_DB8OSMAPFIX_ORDERING_NOTE_LABEL" description="PLG_SYSTEM_DB8OSMAPFIX_ORDERING_NOTE" />
 			</fieldset>
 		</fields>
 	</config>
