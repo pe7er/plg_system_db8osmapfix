@@ -1,0 +1,23 @@
+<updates>
+    <update>
+        <name>System - db8 OSMap Fix</name>
+        <description>Cleans up OSMap SEF URLs by stripping the redundant view, id and format query parameters that Joomla's legacy router leaves behind.</description>
+        <element>db8osmapfix</element>
+        <type>plugin</type>
+        <folder>system</folder>
+        <client>site</client>
+        <version>0.9.0</version>
+        <infourl title="plg_system_db8osmapfix">https://github.com/pe7er/plg_system_db8osmapfix</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://github.com/pe7er/plg_system_db8osmapfix/releases/download/1.0.0/plg_system_db8osmapfix-1.0.0.zip</downloadurl>
+        </downloads>
+        <sha512>0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</sha512>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <maintainer>Peter Martin</maintainer>
+        <maintainerurl>https://extensions.db8.nl</maintainerurl>
+        <php_minimum>8.1.0</php_minimum>
+        <targetplatform name="joomla" version="^(4|5|6)\." />
+    </update>
+</updates>
