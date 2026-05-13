@@ -6,12 +6,12 @@
         <type>plugin</type>
         <folder>system</folder>
         <client>site</client>
-        <version>0.9.0</version>
+        <version>1.0.0</version>
         <infourl title="plg_system_db8osmapfix">https://github.com/pe7er/plg_system_db8osmapfix</infourl>
         <downloads>
             <downloadurl type="full" format="zip">https://github.com/pe7er/plg_system_db8osmapfix/releases/download/1.0.0/plg_system_db8osmapfix-1.0.0.zip</downloadurl>
         </downloads>
-        <sha512>0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</sha512>
+        <sha512>7cfe9610f2f3466451d9924de0da19c95ede76b77f59232b06a44fe1b921f1894425bb62f850e798f4c48896e8f51552cc473d3c9c1ee3656addf317cb8658dc</sha512>
         <tags>
             <tag>stable</tag>
         </tags>
