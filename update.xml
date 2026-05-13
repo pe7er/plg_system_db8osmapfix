@@ -6,7 +6,7 @@
         <type>plugin</type>
         <folder>system</folder>
         <client>site</client>
-        <version>0.9.0</version>
+        <version>1.0.0</version>
         <infourl title="plg_system_db8osmapfix">https://github.com/pe7er/plg_system_db8osmapfix</infourl>
         <downloads>
             <downloadurl type="full" format="zip">https://github.com/pe7er/plg_system_db8osmapfix/releases/download/1.0.0/plg_system_db8osmapfix-1.0.0.zip</downloadurl>
